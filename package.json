@@ -1,0 +1,17 @@
+{
+  "name": "weather-snapshot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Polls a public weather API, stores every reading in SQLite, and serves a report over HTTP.",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "migrate": "node scripts/migrate.js",
+    "refresh": "node scripts/refresh.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
